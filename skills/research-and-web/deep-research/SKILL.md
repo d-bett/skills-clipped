@@ -58,7 +58,7 @@ jq -r '.debitMicrousd'             /tmp/dr_result.json   # cost in micro-USD (10
 
 Save the report to a markdown file for David, list citation URLs beneath it, and report the cost in dollars.
 
-If `output.sources` comes back empty while the answer shows `[n]` citation markers, that's a DeepAPI regression (fixed 2026-07-05) — still deliver the report, but tell David.
+If `output.sources` comes back empty while the answer shows `[n]` citation markers, that has historically been a DeepAPI-side regression — still deliver the report, but tell David so it can be checked upstream.
 
 ## Bigger topics — multi-call reports
 

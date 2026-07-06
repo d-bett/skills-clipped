@@ -8,7 +8,7 @@ user-invocable: true
 
 Generate a focused `CLAUDE.md` inside a target folder, plus an `AGENTS.md` symlink pointing at it. The file gives any future agent (Claude Code, Codex, etc.) the folder-specific context the global `CLAUDE.md` doesn't cover.
 
-Background reference: `library/claude-code/claude-and-agents-md.md`.
+Background reference: the CLAUDE.md / AGENTS.md conventions in the official Claude Code and agentskills.io docs. (If your setup keeps a local notes file on these conventions, read it first; do not assume one exists.)
 
 ## Process
 

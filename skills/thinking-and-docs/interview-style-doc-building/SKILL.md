@@ -1,6 +1,6 @@
 ---
 name: interview-style-doc-building
-description: Use when David wants to build a structured strategic document by answering questions (life priorities, goals docs, framework files, ranked lists, principles, reviews). Interview one question at a time, patch the file after each answer, then re-ask. Not for day planning (use day-plan).
+description: Use when David wants to build a structured strategic document by answering questions (life priorities, goals docs, framework files, ranked lists, principles, reviews). Interview one question at a time, patch the file after each answer, then re-ask. Differentiator vs brain-to-docs — here David authors every word; the agent only asks and patches, never proposes content.
 ---
 
 # Interview-Style Doc Building
@@ -13,7 +13,7 @@ David's preferred mode for creating durable strategic docs. AI does NOT propose 
 - Filling out a structured doc David explicitly wants to author himself.
 - Quarterly/annual reviews where David's words go into the file.
 
-**NOT for:** day planning (use `day-plan`), task triage (`organize-tasks`), or anything where AI proposes content first.
+**NOT for:** day planning, task triage, or anything where the AI proposes content first. This skill is strictly interview-and-patch — if the agent should draft content itself, use `brain-to-docs` instead.
 
 ## The Loop
 
@@ -65,6 +65,5 @@ Each rank gets patched in as David confirms it.
 
 ## Pairing with Other Skills
 
-- `day-plan` — different pattern (task triage), not interview-style.
-- `organize-tasks` — Todoist-specific.
-- `memory-management` — separate from this; persona/preferences go to memory.
+- `brain-to-docs` — the sibling doc-building skill. Use that one when the agent should draft/propose content and David reacts; use *this* one when David authors every word.
+- Task-triage and day-planning workflows (if present in your setup) are a different pattern — this skill is only for durable strategic docs authored by the user.
